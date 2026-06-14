@@ -1,0 +1,6 @@
+1. Qué información muestra cada comando:
+uname -a: Muestra el nombre del sistema operativo, versión del kernel y arquitectura del computador.
+whoami: Muestra el nombre del usuario que está usando la terminal actualmente.
+
+2. Por qué es útil conocer información del sistema cuando se administra un servidor:
+Es útil para saber qué sistema operativo y versión está corriendo, detectar problemas de compatibilidad, aplicar actualizaciones de seguridad correctas, y saber qué usuario tiene permisos para ejecutar comandos. Así se evita dañar el servidor por falta de información.
